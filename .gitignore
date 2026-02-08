@@ -1,0 +1,7 @@
+.env
+qotd-python/*
+!qotd-python/backend.md
+quotemysql/*
+!quotemysql/db.md
+quotesweb/*
+!quotesweb/frontend.md
